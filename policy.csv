@@ -1,0 +1,25 @@
+﻿Policy item,Prototype rule,How the agent uses it
+Review period,FY2025-26,One annual review period is used for all 111 synthetic records.
+KPI structure,Four role-specific KPIs per employee,Each department has four KPIs mapped to four KRAs.
+KPI weights,"30%, 25%, 25%, 20%",Weights total 100% within each department's KPI set.
+Target achievement,Higher-is-better: Actual ÷ Target; Lower-is-better: Target ÷ Actual,Direction is stored against every KPI. Scores are not capped at 100%.
+Goal completion,KRAs completed ÷ KRAs assigned,Calculated separately from KPI target achievement.
+Productivity,Index with 100 = target,Provided as a synthetic operational indicator; interpret with role context.
+Self-assessment,Employee input on a 1–5 scale,Self-rating is displayed as employee input only; it is not a final appraisal rating.
+Feedback completion,Self-assessment and manager feedback tracked separately,Missing inputs are flagged for follow-up; AI must not invent missing views.
+Evidence validation,Verified evidence records ÷ total KPI records,Needs review and Missing evidence are excluded from verified count.
+AI decision boundary,"No final ratings, promotion, pay, PIP or termination decisions",Agent drafts summaries and questions only; the manager owns interpretation and decisions.
+Evidence-band thresholds (discussion aid only; these are NOT appraisal ratings),,
+Evidence band,Threshold,Suggested interpretation
+Above stretch,1.1,Weighted KPI achievement at or above 110% of target.
+On target,1,Weighted KPI achievement from 100% to below 110%.
+Near target,0.9,Weighted KPI achievement from 90% to below 100%.
+Below target - discuss,,Weighted KPI achievement below 90%; validate context and evidence before conclusions.
+Mandatory human controls,,
+1. Evidence first,"Check source, reporting period, owner and completeness before relying on a KPI.",Do not treat synthetic references as real evidence.
+2. Contextual review,"Consider role, territory, leave, system downtime, portfolio mix and dependencies.",Do not compare employees without role/context calibration.
+3. Employee voice,Review employee self-assessment and invite corrections or context.,Do not infer reasons when the self-assessment is missing.
+4. Manager ownership,"Manager validates the evidence, discusses the draft and records final comments separately.",AI-generated text is advisory and editable.
+5. Fairness and privacy,Use only job-relevant data; restrict access; log changes; test for disparate impact.,No sensitive personal attributes or automated adverse decisions.
+6. Policy approval,"Confirm approved KPI definitions, weightings, thresholds, review cycle and appeal process.",The exercise brief did not provide an approved appraisal policy.
+"Calculation note: percentage-type targets are stored as numeric percentage points (e.g., target 95, actual 92.5); achievement formulas return a ratio (e.g., 97.4%).",,
